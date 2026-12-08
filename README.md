@@ -9,7 +9,7 @@ A concise Kafka outage excuse built around a poison-pill event and a 30-day cons
 ## Run it
 
 ```sh
-node main.ts
+npx --yes tsx main.ts
 ```
 
 The program writes the frozen entry to `/output/entry.txt` (or to `MAKEFUN_OUTPUT_DIR` when set).
